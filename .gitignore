@@ -1,0 +1,8 @@
+# Ignore build files, IDE configs 
+build/
+*.o
+*.elf
+*.bin
+*.hex
+.vscode/
+.idea/

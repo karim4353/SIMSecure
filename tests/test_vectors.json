@@ -1,0 +1,10 @@
+[
+    {
+        "sms": "+CMGR: \"REC UNREAD\",\"+1234567890\",,\"RELAY_ON:1 otp:123456\"",
+        "expected": {"number": "+1234567890", "cmd": "RELAY_ON:1", "otp": "123456"}
+    },
+    {
+        "sms": "+CMGR: \"REC UNREAD\",\"+9999999999\",,\"Unauthorized\"",
+        "expected": null
+    }
+]

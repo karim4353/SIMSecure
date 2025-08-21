@@ -1,0 +1,8 @@
+# Wiring
+
+- STM32 PA9 -> SIM RX
+- STM32 PA10 -> SIM TX
+- STM32 PB6 -> EEPROM SCL
+- STM32 PB7 -> EEPROM SDA
+- STM32 PC13 -> Relay Input
+- Power: 5V to STM32, 4V to SIM800L.
